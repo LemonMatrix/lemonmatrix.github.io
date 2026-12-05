@@ -1,0 +1,55 @@
+{
+  "run_id": "45643568-0032-4423-98a3-65a8d93cbc4e",
+  "trials": [
+    {
+      "ttft_ms": 8.628,
+      "decode_tokens_per_sec": 275.0862743755365,
+      "prompt_tokens": 35,
+      "output_tokens": 234,
+      "cache_tokens": 0,
+      "watts": null,
+      "vram_gb": 1.3678932189941406,
+      "host_memory_gb": 30.4
+    },
+    {
+      "ttft_ms": 26.247,
+      "decode_tokens_per_sec": 258.40971620532935,
+      "prompt_tokens": 35,
+      "output_tokens": 256,
+      "cache_tokens": 0,
+      "watts": null,
+      "vram_gb": 1.3678932189941406,
+      "host_memory_gb": 30.4
+    },
+    {
+      "ttft_ms": 9.621,
+      "decode_tokens_per_sec": 242.51395179866125,
+      "prompt_tokens": 35,
+      "output_tokens": 252,
+      "cache_tokens": 0,
+      "watts": null,
+      "vram_gb": 1.3678932189941406,
+      "host_memory_gb": 30.5
+    },
+    {
+      "ttft_ms": 9.271,
+      "decode_tokens_per_sec": 215.88909903975915,
+      "prompt_tokens": 35,
+      "output_tokens": 256,
+      "cache_tokens": 0,
+      "watts": null,
+      "vram_gb": 1.3678932189941406,
+      "host_memory_gb": 30.5
+    },
+    {
+      "ttft_ms": 12.261,
+      "decode_tokens_per_sec": 244.16344873172488,
+      "prompt_tokens": 35,
+      "output_tokens": 223,
+      "cache_tokens": 0,
+      "watts": null,
+      "vram_gb": 1.3678932189941406,
+      "host_memory_gb": 30.5
+    }
+  ]
+}
